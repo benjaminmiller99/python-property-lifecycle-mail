@@ -1,0 +1,19 @@
+# python-property-lifecycle-mail
+
+> Typed Python workflow for property-management lifecycle email templates.
+
+## What this repository proves
+
+User outcome: A typed maintenance-request workflow with server-side template preview and a focused test.
+Use case: property lifecycle email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.template.create`
+
+Infrai capabilities used: email.template.create, email.template.preview, email.send
+Runnable entry points: see README.md
+Verification sources: `test_property_mail.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
